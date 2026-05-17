@@ -1,0 +1,45 @@
+# Build outputs
+build/
+*.o
+*.d
+*.lst
+*.elf
+*.bin
+*.hex
+*.map
+*.lss
+*.elf.in
+
+# IAR Workbench IDE generated files
+EWARM/Exe/
+EWARM/Obj/
+EWARM/List/
+EWARM/settings/
+EWARM/*.dep
+EWARM/*.pbd
+EWARM/*.pbi
+
+# STM32CubeIDE / Eclipse
+.settings/
+.cproject
+.project
+*.launch
+
+# VS Code / STM32 for VSCode extension
+.vscode/
+*.code-workspace
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Compiler definition secret files (per STM32-for-VSCode.config.yaml)
+*.definition
+
+# OpenOCD logs
+openocd.log
+
+# Doxygen output
+docs/html/
+docs/latex/
